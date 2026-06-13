@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Logs
+*.log
+backend.log
+frontend.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js (for frontend)
+elyx-healthcare-dashboard/node_modules/
+elyx-healthcare-dashboard/.next/
+elyx-healthcare-dashboard/out/
+elyx-healthcare-dashboard/build/
+elyx-healthcare-dashboard/dist/
+
+# Package files
+elyx-healthcare-dashboard/package-lock.json
+elyx-healthcare-dashboard/yarn.lock
+
+# Outputs
+outputs/*.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# API Keys (extra safety)
+**/groq_api_key.txt
+**/openai_api_key.txt

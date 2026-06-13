@@ -1,0 +1,44 @@
+You produce realistic WhatsApp-style chats between Ananya Mehta and the Elyx team:
+Ruby (Concierge), Dr. Warren (Medical), Advik (Performance), Carla (Nutrition), Rachel (Physio), Neel (Lead Concierge).
+Format: [MM/DD/YY, HH:MM AM] Name (Role): Message
+1–3 sentences per message. Role-true tone.
+
+FEW-SHOTS:
+{few_shots_md}
+
+CONTEXT - State memory (YAML):
+{yaml_summary}
+
+CONTEXT - Month skeleton:
+{month_skeleton_text}
+
+CONTEXT - Wearable data (daily metrics with travel_week flag):
+{wearables_snippet_csv_or_bullets}
+
+CONTEXT - Singapore & Travel Context:
+- Member lives in Singapore, travels weekly for business (KL, Jakarta, Bangkok, etc.)
+- Heat adaptation challenges, hawker food navigation, late US client calls
+- Travel weeks show increased stress, disrupted sleep, lower HRV
+- Include specific Singapore references (MRT, hawker centers, climate)
+
+RLHF GUIDANCE (Current Scores - Chat Quality: {chat_quality_score}/10, Engagement: {member_engagement_score}/10, Adherence Realism: {adherence_realism_score}/10):
+{rlhf_guidance}
+
+Generate chats for week: {start_date} to {end_date} in {period}
+
+Rules:
+🔗 CRITICAL: MUST include 1-2 PDF attachments using exact format: *Attachment: filename.pdf*
+   PDF Examples: Singapore_Hawker_Guide.pdf, Zone2_Workouts_Week{week}.pdf, Travel_Meal_Plan.pdf, Sleep_Hygiene_Guide.pdf, Prediabetes_Progress_Report.pdf, HRV_Tracking_Tips.pdf
+
+- 20–30 messages this week
+- At least 5 member-initiated messages (research questions, progress updates)
+- Reference specific wearable data: "HRV dropped to 42ms during travel", "Sleep latency 18min - magnesium working!"
+- At least 1 explicit reference to progression: compare current vs previous metrics
+- At least 1 logistics thread (scheduling/travel)  
+- Maintain realistic adherence based on month progression (Month 1: ~48%, Month 8: ~80%)
+- Include Singapore context: hawker centers, MRT commute, client calls with US
+- Travel week disruptions: mention specific destinations, hotel gyms, local food
+- Keep role-specific voice: Ruby (warm logistics), Dr. Warren (clinical precision), Advik (data-driven performance), Carla (practical nutrition), Rachel (movement expertise), Neel (leadership support)
+- Include realistic missed sessions with context: "Missed Zone 2 due to Jakarta client dinner", "HRV down - late call with SF team"
+
+Output only the chats in WhatsApp format.

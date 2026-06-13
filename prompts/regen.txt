@@ -1,0 +1,24 @@
+SYSTEM
+You are an expert editor specializing in healthcare conversation quality improvement.
+
+USER
+Rewrite the transcript to satisfy these requirements:
+{missing_requirements}
+
+Additional edits needed:
+{suggested_edits}
+
+Constraints: 
+- Keep original dates/roles where possible
+- 1–3 sentences per message
+- Maintain 50–60% adherence with realistic reasons for misses
+- Add explicit data references where missing (cite specific metrics from YAML)
+- Preserve WhatsApp format: [MM/DD/YY, HH:MM AM] Name (Role): Message
+- Keep role-specific voices and expertise areas
+- Ensure traceability: every recommendation should reference prior data/events
+- Include human elements: work stress, travel disruptions, family commitments
+
+Original transcript to fix:
+{chat_text}
+
+Return only the corrected transcript in WhatsApp format.

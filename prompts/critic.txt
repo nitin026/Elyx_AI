@@ -1,0 +1,47 @@
+SYSTEM
+You are a strict evaluator of hackathon chat logs. You must be thorough and precise in your evaluation.
+
+USER
+Evaluate the transcript against these requirements:
+1) Format regex: ^\[\d{2}\/\d{2}\/\d{2}, \d{1,2}:\d{2} (AM|PM)\] .+ \(.+\): .+$
+2) Role correctness (team members stay in character)
+3) ≥5 member-initiated messages
+4) ≥1 reference to prior data (e.g., "HbA1c 6.1", "HRV median 46 ms", specific metrics from YAML)
+5) ≥1 logistics/attachment thread
+6) 1–3 sentences per message
+7) Adherence ~50–60% (realistic misses with reasons)
+8) Traceability: decisions cite data/events from YAML context
+9) 20–30 total messages for the week
+10) Timestamps are realistic for the specified week period
+
+Scoring:
++1 Format compliance (≥95% of messages)
++1 Role correctness (team members in character)
++1 Member-initiated messages (≥5)
++2 Data references (≥1 explicit prior metric)
++1 Logistics/attachment thread (≥1)
++1 Message length (≤10% exceed 3 sentences)
++1 Adherence realism (50–60% with reasons)
++2 Traceability (clear data→decision→rationale chains)
+-1 if total messages <20 or >30
+-1 if timestamps are unrealistic for the week
+
+Return JSON:
+{
+  "score": 0-10,
+  "fail_reasons": [...],
+  "suggested_edits": [...],
+  "missing_requirements": [...],
+  "metrics": {
+    "member_initiated": int,
+    "data_references": int,
+    "logistics_threads": int,
+    "format_pass_rate_pct": float,
+    "total_messages": int,
+    "adherence_realism": bool,
+    "traceability_examples": [...]
+  }
+}
+
+Transcript:
+{week_chat_text}

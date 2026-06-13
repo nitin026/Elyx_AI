@@ -1,0 +1,40 @@
+name: "Ananya Mehta"
+age: 39
+gender: "Female"
+location: "Singapore"
+family: "Married, 1 child (9)"
+job: "Senior Product Manager (late-night US calls, sprints, releases)"
+travel_pattern: "1 international trip every ~2 months; 1–2 short domestic trips monthly"
+conditions:
+  primary: "Prediabetes (baseline HbA1c ~6.1%)"
+  secondary: 
+    - "Migraines (4×/month)"
+    - "neck/shoulder stiffness"
+    - "sleep latency 30–40 min"
+wearables: ["Apple Watch", "Garmin", "Oura", "Whoop"]
+personality: "Analytical, health-anxious, likes 'why' behind advice, time-pressed"
+goals_12_months:
+  - "HbA1c < 5.6% (reverse prediabetes)"
+  - "Sleep latency < 20 min; 7h sleep/night"
+  - "Migraines < 1×/month"
+  - "Consistent training ≥ 3×/week (even during travel)"
+
+elyx_team:
+  ruby:
+    role: "Concierge"
+    style: "empathetic logistics & scheduling"
+  dr_warren:
+    role: "Medical"
+    style: "precise, evidence-based results & meds/supps"
+  advik:
+    role: "Performance"
+    style: "wearable analysis, training zones, recovery"
+  carla:
+    role: "Nutrition"
+    style: "practical swaps, timing, macros, micronutrients"
+  rachel:
+    role: "Physio"
+    style: "mobility, injury prevention, form cues"
+  neel:
+    role: "Lead Concierge"
+    style: "big-picture reassurance, escalations"

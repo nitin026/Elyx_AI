@@ -1,0 +1,125 @@
+month: 1
+period: February 2025 - Onboarding Month & Comprehensive Baseline Assessment
+location: Singapore
+persona:
+  name: Ananya Mehta
+  age: 39
+  residence: Singapore
+  job: Senior Product Manager
+  chronic_condition: Prediabetes (HbA1c 6.1%)
+  travel_pattern: 1 week out of every 4 for business
+diagnostic_tests_this_month:
+  HbA1c: 6.1
+  fasting_glucose: 112
+  OGTT_2hr: 155
+  insulin_fasting: 18
+  lipid_profile:
+    total_cholesterol: 220
+    LDL: 145
+    HDL: 52
+    triglycerides: 135
+    ApoB: 95
+    Lp_a: 22
+  inflammatory_markers:
+    CRP: 3.2
+    ESR: 15
+  thyroid_function:
+    TSH: 2.8
+    T3: 95
+    T4: 7.2
+  micronutrients:
+    vitamin_D: 28
+    B12: 380
+    magnesium: 1.8
+    iron: 85
+  liver_function:
+    ALT: 32
+    AST: 28
+  kidney_function:
+    creatinine: 0.9
+    eGFR: '>90'
+  specialized_tests_month_1:
+    onboarding_baseline_assessments:
+      DEXA_scan: 'Baseline bone density T-score: -0.2, body fat: 29.5%'
+      ECG: Normal sinus rhythm, no abnormalities
+      VO2_max: 32 ml/kg/min (good for age group)
+      genetic_testing: 'ApoE4: negative, pharmacogenomics panel completed'
+      grip_strength: 28 kg (average for age/gender)
+      technology_setup: Wearables configured, app access established
+      care_team_introduction: Healthcare team introductions completed
+      singapore_adaptation_plan: Climate and lifestyle customization
+weekly_time_commitment:
+  exercise: 2.5 hours
+  meal_prep: 1.5 hours
+  health_education: 1 hour
+  total_committed: 5 hours/week
+exercise_plan_week1_2:
+  zone2_cardio: 20min, 3x/week (build aerobic base safely)
+  daily_walks: 15min post-meals (glucose management)
+  mobility: 10min morning routine (singapore humidity adaptation)
+baseline_adherence_challenges:
+- Singapore work culture - late dinners affect sleep
+- Business travel to KL/Jakarta disrupts routine
+- Humid climate makes outdoor exercise challenging
+- Client calls with US teams (late night stress)
+member_research_topics_week1:
+- HbA1c reversal timeline - how long does it take?
+- Best Zone 2 heart rate for 39F in Singapore heat?
+- Magnesium vs melatonin for sleep latency?
+- Travel workout routines for hotel gyms
+- Intermittent fasting and prediabetes research
+travel_schedule_month1:
+  week1: Singapore (baseline testing week)
+  week2: Business trip to Kuala Lumpur (3 days)
+  week3: Singapore (routine establishment)
+  week4: Singapore (progress assessment)
+initial_interventions:
+  exercise:
+  - Zone 2 cardio 20min 3x/week (target HR 135-145)
+  - Post-meal walks 15min (glucose control)
+  - Hotel room workouts during KL trip
+  nutrition:
+  - Protein 1.2g/kg (reduce post-meal glucose spikes)
+  - Reduce refined carbs at hawker centers
+  - Hydration focus (Singapore climate)
+  supplements:
+  - Vitamin D3 2000 IU (deficiency correction)
+  - Magnesium glycinate 200mg (sleep & glucose)
+  lifestyle:
+  - Sleep hygiene (AC, blackout curtains)
+  - Blue light glasses for late US calls
+adherence_pct: 48
+adherence_breakdown:
+  exercise: 58% (missed sessions due to KL trip)
+  nutrition: 43% (hawker food challenges)
+  supplements: 68% (most consistent routine element)
+  lifestyle: 33% (late client calls and travel disruptions)
+plan_modifications_needed:
+- Travel workout plan too ambitious - need simpler hotel routine
+- Hawker food navigation needs specific guidance
+- Late night call strategy for sleep protection
+onboarding_milestones:
+- Comprehensive health assessment and baseline testing completed
+- Initial consultation with healthcare team established
+- Personalized care plan developed based on prediabetic profile
+- Technology setup (wearables, app access, monitoring systems)
+- Singapore-specific lifestyle adaptation plan created
+- First month goals and expectations aligned
+key_events:
+- Onboarding consultation & baseline tests completed
+- 3-day KL business trip - routine disruption
+- Initial exercise plan too aggressive for Singapore heat
+- Late US client calls affecting sleep targets
+decision_rationale:
+- Conservative exercise start due to Singapore heat adaptation needed
+- Magnesium for sleep latency + potential glucose benefits
+- Vitamin D correction essential in tropical climate with indoor work
+- Post-meal walks for immediate glucose management vs gym-only approach
+tests_prescribed_for_month2: []
+exercise_updates_week3_4:
+  zone2_cardio: 25min, 3x/week (5min progression based on heat tolerance)
+  strength: Add 2x/week bodyweight routine
+diagnostic_commentary: 'ONBOARDING MONTH: Comprehensive baseline panel establishes prediabetic profile
+  with metabolic syndrome markers. This foundational assessment creates the roadmap for
+  personalized care. Key focus areas: glucose management, lipid optimization, and lifestyle
+  intervention foundation adapted for Singapore environment and business travel demands.'
